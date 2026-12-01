@@ -34,6 +34,19 @@
 <a href="https://shazagency.com">
   <img src="https://img.shields.io/badge/Agency-0A101F?style=for-the-badge&logo=googlechrome&logoColor=22D3EE&labelColor=0A101F" alt="Shaz Agency" />
 </a>
+&nbsp;&nbsp;
+<a href="https://github.com/berkaysahin-dev/shark-tank-gauntlet">
+  <img src="https://img.shields.io/badge/The_Gauntlet-0A101F?style=for-the-badge&logo=github&logoColor=F59E0B&labelColor=0A101F" alt="The Gauntlet" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/berkaysahin-dev/shark-tank-gauntlet">
+  <strong>The Gauntlet</strong>
+</a>
+&nbsp;·&nbsp;
+Pitch your startup to 5 ruthless AI buyer personas before real customers say no
+(<a href="https://gauntlet.berkaysahin.net">gauntlet.berkaysahin.net</a>)
 
 <br/>
 
