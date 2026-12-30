@@ -11,9 +11,9 @@
 
 <!-- Contribution Snake -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berkaysahin-dev/berkaysahin-dev/main/github-snake-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/berkaysahin-dev/berkaysahin-dev/main/github-snake.svg?v=3" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/berkaysahin-dev/berkaysahin-dev/main/github-snake.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/berkaysahin-dev/berkaysahin-dev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/berkaysahin-dev/berkaysahin-dev/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/berkaysahin-dev/berkaysahin-dev/output/github-snake.svg" width="100%" />
 </picture>
 
 <br/><br/>
